@@ -1,0 +1,15 @@
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.csproj.AssemblyReference.cache
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.csproj.SuggestedBindingRedirects.cache
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.Properties.Resources.resources
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.csproj.GenerateResource.cache
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.csproj.CoreCompileInputs.cache
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\bin\Debug\AdibMostafavi.exe.config
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\bin\Debug\AdibMostafavi.exe
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\bin\Debug\AdibMostafavi.pdb
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.exe
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.pdb
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.Login.resources
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.main.resources
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.Average.resources
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.Calculator.resources
+E:\Project For Network\Barname Sazi Pishrafte\AdibMostafavi\obj\Debug\AdibMostafavi.RandomNumber.resources
